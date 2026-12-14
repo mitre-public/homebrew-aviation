@@ -2,7 +2,7 @@ class Boogie < Formula
   desc "Command-line viewer for ARINC 424 and DAFIF navigation data"
   homepage "https://github.com/mitre-public/boogie-cli"
   url "https://github.com/mitre-public/boogie-cli/releases/download/8.1.1-2/boogie-8.1.1-2.tar.gz"
-  sha256 "82b5f67c3a156c01380f530e3c2ee4e40ba879c6987ca6385ee491ee5edc1b06"
+  sha256 "a28a9c830c18fc687a6ddf724ae150573726e849dfa4024d42fbb12d0cbf1b2a"
   license "Apache-2.0"
 
   # Releases are tagged with the Boogie version and a release number, e.g. 8.1.1-1.
